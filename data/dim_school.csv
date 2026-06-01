@@ -1,0 +1,161 @@
+SchoolCode,SchoolName,SchoolType,Region,Remoteness,Latitude,Longitude,Capacity
+1001,Sydney Primary School 1,Primary,Sydney - Parramatta,Major Cities,-33.8929,151.71385,560
+1002,Sydney Primary School 2,Primary,Sydney - Parramatta,Major Cities,-33.22936,151.04279,580
+1003,Sydney Secondary School 3,Secondary,Sydney - Parramatta,Major Cities,-32.99674,151.40443,790
+1004,Hunter Valley Primary School 4,Primary,Hunter Valley,Inner Regional,-32.72672,150.84541,480
+1005,Sydney Primary School 5,Primary,Sydney - Outer West/Blue Mtns,Major Cities,-33.77058,151.56264,180
+1006,Hunter Valley Secondary School 6,Secondary,Hunter Valley,Inner Regional,-33.712,150.69974,980
+1007,New England and North West Primary School 7,Primary,New England and North West,Outer Regional,-33.8169,151.68172,480
+1008,Far West and Orana Primary School 8,Primary,Far West and Orana,Outer Regional,-33.61595,151.16269,490
+1009,Sydney Secondary School 9,Secondary,Sydney - Outer West/Blue Mtns,Major Cities,-33.87625,151.79572,350
+1010,New England and North West Primary School 10,Primary,New England and North West,Outer Regional,-34.05233,151.61507,520
+1011,Sydney Primary School 11,Primary,Sydney - Inner West,Major Cities,-33.85826,150.6295,500
+1012,Hunter Valley Secondary School 12,Secondary,Hunter Valley,Inner Regional,-33.06505,150.83478,710
+1013,New England and North West Primary School 13,Primary,New England and North West,Outer Regional,-32.97281,150.8282,390
+1014,Sydney Primary School 14,Primary,Sydney - Inner West,Major Cities,-33.08204,151.19181,430
+1015,Sydney Primary School 15,Primary,Sydney - Outer South West,Major Cities,-32.73038,151.72921,520
+1016,Far West and Orana Primary School 16,Primary,Far West and Orana,Outer Regional,-33.05489,150.64802,550
+1017,Sydney Primary School 17,Primary,Sydney - Parramatta,Major Cities,-33.06147,151.25495,860
+1018,Sydney Secondary School 18,Secondary,Sydney - Inner West,Major Cities,-32.8015,150.77968,1640
+1019,Hunter Valley Primary School 19,Primary,Hunter Valley,Inner Regional,-32.84742,151.51107,420
+1020,Illawarra Primary School 20,Primary,Illawarra,Inner Regional,-32.70168,150.77282,240
+1021,New England and North West Primary School 21,Primary,New England and North West,Outer Regional,-33.20909,150.7917,680
+1022,Sydney Primary School 22,Primary,Sydney - Outer South West,Major Cities,-33.77567,150.64637,750
+1023,Illawarra Primary School 23,Primary,Illawarra,Inner Regional,-33.19917,151.02248,420
+1024,Sydney Primary School 24,Primary,Sydney - Parramatta,Major Cities,-32.82231,150.73879,620
+1025,Sydney Primary School 25,Primary,Sydney - Inner West,Major Cities,-33.11966,150.6801,470
+1026,Sydney Secondary School 26,Secondary,Sydney - Inner West,Major Cities,-33.44908,150.65919,1100
+1027,Sydney Secondary School 27,Secondary,Sydney - Outer West/Blue Mtns,Major Cities,-33.72584,151.54769,900
+1028,Far West and Orana Primary School 28,Primary,Far West and Orana,Outer Regional,-33.40302,150.94299,460
+1029,Hunter Valley Primary School 29,Primary,Hunter Valley,Inner Regional,-33.59985,151.48163,880
+1030,Illawarra Primary School 30,Primary,Illawarra,Inner Regional,-33.32546,151.40802,540
+1031,Richmond Primary School 31,Primary,Richmond - Tweed,Inner Regional,-33.64511,151.25893,200
+1032,Hunter Valley Primary School 32,Primary,Hunter Valley,Inner Regional,-33.00266,151.36436,470
+1033,Illawarra Secondary School 33,Secondary,Illawarra,Inner Regional,-33.62388,151.49981,890
+1034,New England and North West Primary School 34,Primary,New England and North West,Outer Regional,-33.13343,151.49361,650
+1035,Richmond Secondary School 35,Secondary,Richmond - Tweed,Inner Regional,-34.01241,151.26608,770
+1036,Hunter Valley Secondary School 36,Secondary,Hunter Valley,Inner Regional,-33.40546,151.6576,730
+1037,Hunter Valley Secondary School 37,Secondary,Hunter Valley,Inner Regional,-33.23293,151.14587,410
+1038,Sydney Primary School 38,Primary,Sydney - Parramatta,Major Cities,-33.23629,151.0965,220
+1039,Sydney Primary School 39,Primary,Sydney - Outer South West,Major Cities,-32.89305,150.80548,510
+1040,Hunter Valley Primary School 40,Primary,Hunter Valley,Inner Regional,-32.73577,150.65308,590
+1041,Richmond Primary School 41,Primary,Richmond - Tweed,Inner Regional,-33.8097,151.45698,760
+1042,New England and North West Primary School 42,Primary,New England and North West,Outer Regional,-32.88623,151.51949,430
+1043,Richmond Primary School 43,Primary,Richmond - Tweed,Inner Regional,-33.98857,150.7909,300
+1044,Central Coast Primary School 44,Primary,Central Coast,Major Cities,-34.02511,150.86335,410
+1045,Far West and Orana Secondary School 45,Secondary,Far West and Orana,Outer Regional,-34.03698,151.14244,680
+1046,Sydney Secondary School 46,Secondary,Sydney - Outer West/Blue Mtns,Major Cities,-32.85768,151.71495,1130
+1047,Sydney Secondary School 47,Secondary,Sydney - Outer South West,Major Cities,-33.29472,150.70371,1300
+1048,Central Coast Secondary School 48,Secondary,Central Coast,Major Cities,-33.47277,150.74086,1530
+1049,Sydney Secondary School 49,Secondary,Sydney - Outer South West,Major Cities,-33.15724,151.04794,350
+1050,New England and North West Primary School 50,Primary,New England and North West,Outer Regional,-33.64502,151.4299,440
+1051,Richmond Primary School 51,Primary,Richmond - Tweed,Inner Regional,-33.41797,150.79166,600
+1052,Hunter Valley Central/Community School 52,Central/Community,Hunter Valley,Inner Regional,-33.86435,151.31292,70
+1053,Hunter Valley Primary School 53,Primary,Hunter Valley,Inner Regional,-33.28356,151.22259,550
+1054,Sydney Secondary School 54,Secondary,Sydney - Outer West/Blue Mtns,Major Cities,-32.98043,151.17314,1360
+1055,New England and North West Primary School 55,Primary,New England and North West,Outer Regional,-32.98165,150.89522,450
+1056,Hunter Valley Primary School 56,Primary,Hunter Valley,Inner Regional,-33.48956,151.03696,260
+1057,Richmond Primary School 57,Primary,Richmond - Tweed,Inner Regional,-33.35737,151.63898,540
+1058,Illawarra Primary School 58,Primary,Illawarra,Inner Regional,-34.06181,151.31828,440
+1059,Sydney Primary School 59,Primary,Sydney - Inner West,Major Cities,-33.62801,151.27655,470
+1060,Sydney Secondary School 60,Secondary,Sydney - Outer South West,Major Cities,-33.29076,150.60259,1640
+1061,Sydney Primary School 61,Primary,Sydney - Outer West/Blue Mtns,Major Cities,-33.3241,151.349,420
+1062,Sydney Secondary School 62,Secondary,Sydney - Outer West/Blue Mtns,Major Cities,-33.18119,151.13045,1290
+1063,Sydney Secondary School 63,Secondary,Sydney - Inner West,Major Cities,-32.94984,151.70096,1870
+1064,Sydney Primary School 64,Primary,Sydney - Outer South West,Major Cities,-33.52302,151.42517,490
+1065,Sydney Primary School 65,Primary,Sydney - Inner West,Major Cities,-33.15038,150.65847,400
+1066,Central Coast Primary School 66,Primary,Central Coast,Major Cities,-33.5326,150.95347,910
+1067,Sydney Primary School 67,Primary,Sydney - Outer West/Blue Mtns,Major Cities,-34.07033,151.57283,500
+1068,Far West and Orana Primary School 68,Primary,Far West and Orana,Outer Regional,-33.6715,151.30223,710
+1069,Sydney Primary School 69,Primary,Sydney - Parramatta,Major Cities,-34.06467,150.86876,630
+1070,Sydney Secondary School 70,Secondary,Sydney - Outer West/Blue Mtns,Major Cities,-33.14903,151.65948,760
+1071,Far West and Orana Primary School 71,Primary,Far West and Orana,Outer Regional,-33.24069,150.8148,700
+1072,Sydney Primary School 72,Primary,Sydney - Outer South West,Major Cities,-32.84521,151.53576,520
+1073,New England and North West Primary School 73,Primary,New England and North West,Outer Regional,-33.29307,151.41824,590
+1074,Central Coast Primary School 74,Primary,Central Coast,Major Cities,-33.42415,151.45076,790
+1075,Richmond Secondary School 75,Secondary,Richmond - Tweed,Inner Regional,-32.80243,151.07355,1030
+1076,New England and North West Secondary School 76,Secondary,New England and North West,Outer Regional,-33.37727,151.57061,730
+1077,Hunter Valley Primary School 77,Primary,Hunter Valley,Inner Regional,-33.88784,151.60029,660
+1078,Far West and Orana Primary School 78,Primary,Far West and Orana,Outer Regional,-33.36504,150.98814,620
+1079,Central Coast Primary School 79,Primary,Central Coast,Major Cities,-33.39448,151.04671,480
+1080,Illawarra Secondary School 80,Secondary,Illawarra,Inner Regional,-33.73802,150.9046,600
+1081,Far West and Orana Primary School 81,Primary,Far West and Orana,Outer Regional,-32.72727,150.79689,900
+1082,New England and North West Central/Community School 82,Central/Community,New England and North West,Outer Regional,-33.1076,151.46692,340
+1083,Hunter Valley Secondary School 83,Secondary,Hunter Valley,Inner Regional,-33.15289,151.16935,400
+1084,Central Coast Secondary School 84,Secondary,Central Coast,Major Cities,-32.71914,151.6777,1160
+1085,Central Coast Primary School 85,Primary,Central Coast,Major Cities,-33.59392,150.73848,390
+1086,New England and North West Primary School 86,Primary,New England and North West,Outer Regional,-33.59449,151.35124,550
+1087,Sydney Secondary School 87,Secondary,Sydney - Outer South West,Major Cities,-33.35054,150.71699,1140
+1088,Central Coast Primary School 88,Primary,Central Coast,Major Cities,-33.64577,151.29001,710
+1089,Sydney Primary School 89,Primary,Sydney - Outer West/Blue Mtns,Major Cities,-34.09264,150.66854,580
+1090,Sydney Secondary School 90,Secondary,Sydney - Outer West/Blue Mtns,Major Cities,-32.75924,150.8616,1100
+1091,New England and North West Primary School 91,Primary,New England and North West,Outer Regional,-32.98384,150.89773,520
+1092,New England and North West Primary School 92,Primary,New England and North West,Outer Regional,-32.72665,151.68612,340
+1093,Far West and Orana Secondary School 93,Secondary,Far West and Orana,Outer Regional,-32.7273,151.13823,800
+1094,Hunter Valley Primary School 94,Primary,Hunter Valley,Inner Regional,-33.13003,151.40514,560
+1095,New England and North West Secondary School 95,Secondary,New England and North West,Outer Regional,-32.7347,151.21381,800
+1096,Sydney Secondary School 96,Secondary,Sydney - Inner West,Major Cities,-33.48899,151.652,1040
+1097,Central Coast Secondary School 97,Secondary,Central Coast,Major Cities,-33.2321,151.76478,520
+1098,Sydney Primary School 98,Primary,Sydney - Outer West/Blue Mtns,Major Cities,-32.76343,151.42377,270
+1099,New England and North West Primary School 99,Primary,New England and North West,Outer Regional,-33.44442,151.3432,360
+1100,Sydney Primary School 100,Primary,Sydney - Outer West/Blue Mtns,Major Cities,-33.9501,151.01875,450
+1101,Sydney Primary School 101,Primary,Sydney - Parramatta,Major Cities,-33.61269,151.61171,660
+1102,New England and North West Primary School 102,Primary,New England and North West,Outer Regional,-33.84721,151.49069,470
+1103,Sydney Central/Community School 103,Central/Community,Sydney - Inner West,Major Cities,-32.71811,151.26333,420
+1104,New England and North West Primary School 104,Primary,New England and North West,Outer Regional,-33.66229,151.20109,690
+1105,New England and North West Primary School 105,Primary,New England and North West,Outer Regional,-33.05082,151.74863,550
+1106,Sydney Secondary School 106,Secondary,Sydney - Inner West,Major Cities,-33.07254,151.30484,750
+1107,Sydney Primary School 107,Primary,Sydney - Outer South West,Major Cities,-32.99425,151.15687,410
+1108,Sydney Primary School 108,Primary,Sydney - Inner West,Major Cities,-33.99656,150.91329,700
+1109,New England and North West Primary School 109,Primary,New England and North West,Outer Regional,-33.47939,151.3282,260
+1110,Sydney Central/Community School 110,Central/Community,Sydney - Outer West/Blue Mtns,Major Cities,-33.8316,150.86469,480
+1111,Sydney Primary School 111,Primary,Sydney - Outer South West,Major Cities,-33.42863,151.37728,510
+1112,Sydney Primary School 112,Primary,Sydney - Parramatta,Major Cities,-33.73169,150.80498,330
+1113,Hunter Valley Secondary School 113,Secondary,Hunter Valley,Inner Regional,-34.04984,150.68114,520
+1114,Central Coast Primary School 114,Primary,Central Coast,Major Cities,-33.98256,150.90546,890
+1115,Far West and Orana Primary School 115,Primary,Far West and Orana,Outer Regional,-33.94134,150.83457,630
+1116,Illawarra Primary School 116,Primary,Illawarra,Inner Regional,-32.7316,151.30472,320
+1117,Richmond Secondary School 117,Secondary,Richmond - Tweed,Inner Regional,-33.67193,151.03075,960
+1118,Richmond Primary School 118,Primary,Richmond - Tweed,Inner Regional,-33.09612,151.50264,540
+1119,Richmond Primary School 119,Primary,Richmond - Tweed,Inner Regional,-32.92512,151.53459,600
+1120,Sydney Central/Community School 120,Central/Community,Sydney - Outer South West,Major Cities,-33.9226,151.24356,370
+1121,New England and North West Primary School 121,Primary,New England and North West,Outer Regional,-33.61071,151.45334,510
+1122,Sydney Primary School 122,Primary,Sydney - Parramatta,Major Cities,-33.70479,151.61648,400
+1123,Sydney Primary School 123,Primary,Sydney - Outer South West,Major Cities,-33.79466,150.92857,100
+1124,New England and North West Secondary School 124,Secondary,New England and North West,Outer Regional,-33.58888,151.47624,1580
+1125,Hunter Valley Primary School 125,Primary,Hunter Valley,Inner Regional,-33.9459,150.66019,590
+1126,Richmond Primary School 126,Primary,Richmond - Tweed,Inner Regional,-32.92132,150.92102,470
+1127,Sydney Primary School 127,Primary,Sydney - Inner West,Major Cities,-33.47322,151.021,370
+1128,Far West and Orana Primary School 128,Primary,Far West and Orana,Outer Regional,-33.25237,151.06803,320
+1129,Central Coast Primary School 129,Primary,Central Coast,Major Cities,-33.24319,151.12219,450
+1130,Far West and Orana Primary School 130,Primary,Far West and Orana,Outer Regional,-32.98066,150.86568,620
+1131,Far West and Orana Secondary School 131,Secondary,Far West and Orana,Outer Regional,-33.34589,150.86251,1960
+1132,Central Coast Primary School 132,Primary,Central Coast,Major Cities,-33.08231,150.63477,340
+1133,Sydney Secondary School 133,Secondary,Sydney - Inner West,Major Cities,-32.97177,151.28396,750
+1134,Sydney Primary School 134,Primary,Sydney - Outer West/Blue Mtns,Major Cities,-33.30909,150.99941,440
+1135,Central Coast Primary School 135,Primary,Central Coast,Major Cities,-34.03656,150.80442,220
+1136,Hunter Valley Primary School 136,Primary,Hunter Valley,Inner Regional,-33.27325,151.58641,530
+1137,Sydney Primary School 137,Primary,Sydney - Inner West,Major Cities,-33.98969,150.67961,390
+1138,Sydney Primary School 138,Primary,Sydney - Inner West,Major Cities,-33.70532,151.49017,570
+1139,Sydney Primary School 139,Primary,Sydney - Outer South West,Major Cities,-33.47158,151.30029,280
+1140,Sydney Secondary School 140,Secondary,Sydney - Outer South West,Major Cities,-33.30248,151.294,1240
+1141,Sydney Secondary School 141,Secondary,Sydney - Parramatta,Major Cities,-33.34592,151.69209,1070
+1142,Sydney Primary School 142,Primary,Sydney - Inner West,Major Cities,-33.17296,151.29219,680
+1143,Central Coast Secondary School 143,Secondary,Central Coast,Major Cities,-33.20179,150.70007,740
+1144,Hunter Valley Primary School 144,Primary,Hunter Valley,Inner Regional,-33.30468,151.4039,640
+1145,Illawarra Primary School 145,Primary,Illawarra,Inner Regional,-33.98564,150.87528,390
+1146,Sydney Primary School 146,Primary,Sydney - Parramatta,Major Cities,-32.77374,150.87604,210
+1147,Sydney Primary School 147,Primary,Sydney - Parramatta,Major Cities,-33.65398,151.16928,270
+1148,Illawarra Primary School 148,Primary,Illawarra,Inner Regional,-33.72398,150.70992,360
+1149,Sydney Primary School 149,Primary,Sydney - Outer West/Blue Mtns,Major Cities,-33.66423,150.71801,260
+1150,Sydney Primary School 150,Primary,Sydney - Outer South West,Major Cities,-33.1363,151.34772,660
+1151,Sydney Primary School 151,Primary,Sydney - Outer West/Blue Mtns,Major Cities,-33.14974,151.12369,230
+1152,Sydney Primary School 152,Primary,Sydney - Parramatta,Major Cities,-33.31265,150.60733,460
+1153,New England and North West Secondary School 153,Secondary,New England and North West,Outer Regional,-32.72846,150.65247,120
+1154,Far West and Orana Primary School 154,Primary,Far West and Orana,Outer Regional,-33.07798,151.10803,720
+1155,Central Coast Secondary School 155,Secondary,Central Coast,Major Cities,-33.21659,151.13388,650
+1156,Sydney Primary School 156,Primary,Sydney - Inner West,Major Cities,-33.75326,151.07194,590
+1157,Sydney Primary School 157,Primary,Sydney - Parramatta,Major Cities,-32.81575,151.6395,510
+1158,New England and North West Secondary School 158,Secondary,New England and North West,Outer Regional,-33.14779,151.11367,1210
+1159,New England and North West Secondary School 159,Secondary,New England and North West,Outer Regional,-33.65061,151.65209,1120
+1160,Sydney Primary School 160,Primary,Sydney - Parramatta,Major Cities,-34.03396,150.98956,820
